@@ -282,7 +282,7 @@ AX.forEach((a,i)=>{const[x,y]=pt(i,1),[lx,ly]=pt(i,1.2);s+=`<line class="rg" x1=
 s+=`<line class="sweep" x1="160" y1="150" x2="160" y2="50"/><polygon class="rp" points="${AX.map((a,i)=>pt(i,a[1]/100).join(",")).join(" ")}"/></svg>`;$("radar").innerHTML=s;
 $("bars").innerHTML=AX.map(a=>`<div class="bar"><div><span>${a[0]}</span><span>${a[1]}%</span></div><div class="track"><div class="fill" data-w="${a[1]}"></div></div></div>`).join("")+'<div class="note">Self-assessed, not exam scores.</div>'})();
 // typed roles
-(function(){const r=["Junior Executive, IT Lead","IT Infrastructure Engineer","Network and Security Engineer","System Administrator","B.Tech, Cyber Security","Salesforce Admin (trained)"],el=$("role");let i=0,j=0,del=false;
+(function(){const r=["Junior Executive, Junior IT Lead","IT Infrastructure Engineer","Network and Security Engineer","System Administrator","B.Tech, Cyber Security","Salesforce Admin (trained)"],el=$("role");let i=0,j=0,del=false;
 if(RM){el.textContent=r[0];return}
 (function t(){const w=r[i];j+=del?-1:1;el.textContent=w.slice(0,j);let d=del?35:70;if(!del&&j===w.length){del=true;d=1400}else if(del&&j===0){del=false;i=(i+1)%r.length;d=300}setTimeout(t,d)})()})();
 // terminal
